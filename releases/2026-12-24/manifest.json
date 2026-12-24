@@ -6,8 +6,8 @@
   "artifacts": [
     {
       "file": "Easy-Busy-Chats-guides.zip",
-      "size": 2088027,
-      "sha256": "cf9d04046558f951c73a2c00d28d3d9145e44cc726f147bd71747face62959e9"
+      "size": 2088274,
+      "sha256": "c1c7f0326e8ca912ed1f7bcd0f898816aa23ab24998bacc9178d0dbbba17e533"
     },
     {
       "file": "EasyBusyChat_8.3.19_v0.13.20.cfe",
@@ -16,8 +16,8 @@
     },
     {
       "file": "EasyBusyChat_8.3.19_v0.13.20.zip",
-      "size": 15963887,
-      "sha256": "7e142f95022707ff802ceac62abe22e4dbfb75d0823683ac972896d301661e50"
+      "size": 15964136,
+      "sha256": "1559c66f162dc9e16527fbe01e522920e527b6110b36f1c4398a5ef896aed904"
     },
     {
       "file": "EasyBusyChat_v0.13.20.cfe",
@@ -26,8 +26,8 @@
     },
     {
       "file": "EasyBusyChat_v0.13.20.zip",
-      "size": 15963779,
-      "sha256": "948b20847c9226cedfbb079cf19c500a0587f96fbf1c5fb0852e7848aeabb320"
+      "size": 15964025,
+      "sha256": "edb03de0298fb7c687ea157f1598ade6188fd2e99eec4275687e6a2846bedea2"
     },
     {
       "file": "EasyBusyChatScheduler8319.epf",
@@ -41,8 +41,8 @@
     },
     {
       "file": "EasyBusyChatUniversal_v0.13.20.zip",
-      "size": 15925440,
-      "sha256": "dcb866e4259af3d53437b8637921af9fde15702e8fb02b038005d08bd00e687b"
+      "size": 15925690,
+      "sha256": "dab8708cc076a8d908bc352d574d6accc0ce040078318bb5c6b17d7972b3397d"
     }
   ],
   "bundles": [
