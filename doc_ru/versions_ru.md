@@ -2,12 +2,22 @@
 
 # Версии и архив
 
-## Текущий выпуск 0.11.0 от 05.11.2026
+## Текущий выпуск 0.13.20 от 24.12.2026
+
+| Вариант | Версия | Загрузка |
+|---|---|---|
+| EasyBusyChat для BAS Малий бізнес | 0.13.20 | [ZIP + инструкция](../releases/2026-12-24/EasyBusyChat_v0.13.20.zip?raw=1) · [CFE](../releases/2026-12-24/EasyBusyChat_v0.13.20.cfe?raw=1) |
+| EasyBusyChat для платформы 8.3.19 | 0.13.20 | [ZIP + инструкция](../releases/2026-12-24/EasyBusyChat_8.3.19_v0.13.20.zip?raw=1) · [CFE](../releases/2026-12-24/EasyBusyChat_8.3.19_v0.13.20.cfe?raw=1) · [EPF 1.2](../releases/2026-12-24/EasyBusyChatScheduler8319.epf?raw=1) |
+| EasyBusyChat Universal | 0.13.20 | [ZIP + инструкция](../releases/2026-12-24/EasyBusyChatUniversal_v0.13.20.zip?raw=1) · [CFE](../releases/2026-12-24/EasyBusyChatUniversal_v0.13.20.cfe?raw=1) |
+
+[Изменения](../releases/2026-12-24/RELEASE_NOTES_uk.md) · [SHA-256](../releases/2026-12-24/SHA256SUMS.txt)
+
+## Выпуск 0.11.0 от 05.11.2026
 
 | Вариант | Версия | Загрузка |
 |---|---|---|
 | EasyBusyChat для BAS Малий бізнес | 0.11.0 | [ZIP + инструкция](../releases/2026-11-05/EasyBusyChat_v0.11.0.zip?raw=1) · [CFE](../releases/2026-11-05/EasyBusyChat_v0.11.0.cfe?raw=1) |
-| EasyBusyChat для платформы 8.3.19 | 0.11.0 | [ZIP + инструкция](../releases/2026-11-05/EasyBusyChat_8.3.19_v0.11.0.zip?raw=1) · [CFE](../releases/2026-11-05/EasyBusyChat_8.3.19_v0.11.0.cfe?raw=1) |
+| EasyBusyChat для платформы 8.3.19 | 0.11.0 | [ZIP + инструкция](../releases/2026-11-05/EasyBusyChat_8.3.19_v0.11.0.zip?raw=1) · [CFE](../releases/2026-11-05/EasyBusyChat_8.3.19_v0.11.0.cfe?raw=1) · [EPF 1.0](../releases/2026-11-05/EasyBusyChatScheduler8319.epf?raw=1) |
 | EasyBusyChat Universal | 0.11.0 | [ZIP + инструкция](../releases/2026-11-05/EasyBusyChatUniversal_v0.11.0.zip?raw=1) · [CFE](../releases/2026-11-05/EasyBusyChatUniversal_v0.11.0.cfe?raw=1) |
 
 [Изменения](../releases/2026-11-05/RELEASE_NOTES_uk.md) · [SHA-256](../releases/2026-11-05/SHA256SUMS.txt)
@@ -17,7 +27,7 @@
 | Вариант | Версия | Загрузка |
 |---|---|---|
 | EasyBusyChat для BAS Малий бізнес | 0.10.5 | [ZIP + инструкция](../releases/2026-11-02/EasyBusyChat_v0.10.5.zip?raw=1) · [CFE](../releases/2026-11-02/EasyBusyChat_v0.10.5.cfe?raw=1) |
-| EasyBusyChat для платформы 8.3.19 | 0.10.4 | [ZIP + инструкция](../releases/2026-11-02/EasyBusyChat_8.3.19_v0.10.4.zip?raw=1) · [CFE](../releases/2026-11-02/EasyBusyChat_8.3.19_v0.10.4.cfe?raw=1) |
+| EasyBusyChat для платформы 8.3.19 | 0.10.4 | [ZIP + инструкция](../releases/2026-11-02/EasyBusyChat_8.3.19_v0.10.4.zip?raw=1) · [CFE](../releases/2026-11-02/EasyBusyChat_8.3.19_v0.10.4.cfe?raw=1) · [EPF 1.0](../releases/2026-11-02/EasyBusyChatScheduler8319.epf?raw=1) |
 | EasyBusyChat Universal | 0.10.4 | [ZIP + инструкция](../releases/2026-11-02/EasyBusyChatUniversal_v0.10.4.zip?raw=1) · [CFE](../releases/2026-11-02/EasyBusyChatUniversal_v0.10.4.cfe?raw=1) |
 
 [Изменения (на украинском)](../releases/2026-11-02/RELEASE_NOTES_uk.md) · [SHA-256](../releases/2026-11-02/SHA256SUMS.txt)
